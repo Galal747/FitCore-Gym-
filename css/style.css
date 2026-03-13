@@ -1,0 +1,457 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    box-sizing: border-box;
+     font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/*  sec 1 */
+.hero{
+    /* background-color: #afdaff; */
+}
+
+.container{
+    /* background-color: #0a4171; */
+    width: 80%;
+    margin:  50px auto;
+    padding: 40px 30px;
+}
+
+.parent1{
+    width: 50%;
+    float: left;
+    padding: 10px;
+
+}
+
+.hero_content{
+    /* background-color: blue; */
+    padding: 5px;
+
+}
+
+h1{
+    font-size: 60px;
+    line-height: 75px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h2,h3{
+    font-size: 36px;
+    line-height: 40px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+p{
+    color: #6f6f6f;
+    font-style: normal;
+    font-size: 19px;
+    line-height:2;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.btn1{
+    padding: 20px 40px;
+    background-color: black;
+    color:white;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.btn2{
+    padding: 20px  40px;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.hero_image{
+    /* background-color: brown; */
+    text-align: center;
+}
+
+ .hero_image img{
+    width: 70% ;
+    border-radius: 30px;
+}
+
+/* sec 2 */
+
+.title{
+    /* background-color: blue; */
+    text-align: center;
+    width: 100%;
+    margin: auto;
+}
+
+.more-benefits img{
+    width: 80%; 
+}
+
+.benefit-cards{
+    /* background-color: #afdaff; */
+    width: 100%;
+    margin: auto;
+}
+
+.parent3{
+    width: 33.33%;
+    float: left;
+    padding: 10px;
+}
+
+.card{
+    height: 290px;
+    border-radius: 20px;
+    text-align: center;
+    padding: 30px;
+    margin: 10px;
+}
+
+.card1{
+    background-color: #DBEAFE;
+}
+
+.card2{
+    background-color: #D0FAE5;
+}
+
+.card3{
+    background-color: #F3E8FF;
+}
+
+.icon1{
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #155DFC;
+    margin: 0 auto 20px ;
+    padding:1px;
+}
+
+.shape1{
+    width: 25px;
+    height:25px;
+    border-radius: 5px;
+    background-color: white;
+    margin: 10px  auto;
+    text-align: center;
+}
+
+.card h4{
+   font-family: system-ui ;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.card p{
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.icon2{
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #009966;
+    margin: 0 auto 20px ;
+    padding:1px;
+}
+
+.shape2{
+    width: 25px;
+    height:25px;
+    border-radius: 50%;
+    background-color: white;
+    margin: 10px  auto;
+    text-align: center;
+}
+
+.icon3{
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #9810FA;
+    margin: 0 auto 20px ;
+    padding:1px;
+}
+
+.shape3{
+    width: 25px;
+    height:25px;
+    border-radius: 5px;
+    background-color: white;
+    margin: 10px  auto;
+    text-align: center;
+}
+
+.more-benefits{
+    width: 100%;
+    margin: 30px auto ;
+}
+
+.parent2{
+    width: 50%;
+    float: left;
+    padding: 20px;
+}
+
+.image{
+    text-align: center;
+    margin-top: 5px;
+}
+
+
+.tex{
+    border-left: black solid 4px ;
+    margin: 10px;
+    padding: 5px 30px ;
+}
+
+.tex p{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+}
+
+.image img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.clr{
+    clear: both;
+    
+}
+
+/* sec 3 */
+
+.testimonials{
+    background-color: #f3f9ff;
+}
+
+.reviews{
+    /* background-color: blueviolet; */
+    width: 100%;
+}
+
+.info{
+    /* background-color: #009966; */
+    width: fit-content;
+    float: left;
+    padding-bottom: 10px;
+}
+
+.info .left h3{
+    font-size: 18px;
+    font-weight: 700;
+    text-align: left;
+    padding-left:20px ;
+    margin: -5px 0px;
+}
+
+.info .left p{
+    text-align: left;
+    padding-left:20px ;
+}
+
+.info img{
+    width: 80px;
+    float: left;
+    border-radius: 50%;
+}
+
+.feedback {
+    /* background-color: brown; */
+    width: 100%;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.cr1{
+    background-color:#e1edfd ;
+}
+
+.cr2{
+    background-color:#dcfdec ;
+}
+
+.cr3{
+    background-color:#f6ecff ;
+}
+
+.statistics{
+    background-color: #e2f0ff;
+    width: 100%;
+    margin: 40px auto;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.statistics div{
+   width: 24%;
+   display: inline-block;
+   padding: 40px;
+}
+
+/*  sec 4 */
+
+.form-group,.email,.phone,.membership,.fitness-goals,.sub {
+
+    margin: 10px 0px;
+}
+
+form{
+    background-color: #F9FAFB;
+    width: 75%;
+    border-radius: 20px;
+    margin: 80px auto;
+    padding: 10px;
+}
+
+label{
+    width: 100%;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+input,select{
+    width: 100%;
+    padding:20px;
+    border-radius: 10px;
+}
+
+input::placeholder,textarea::placeholder{
+    font-size: 20px;
+}
+
+.my-select{
+    font-size: 20px;
+}
+
+ .marg{
+    width: 50%;
+    float: left;
+    padding: 10px;
+ }
+
+.email{
+    width: 100%;
+    padding: 10px;
+}
+
+.phone{
+    width: 100%;
+    padding: 10px;
+}
+
+.membership{
+    width: 100%;
+    padding: 10px;
+}
+
+.fitness-goals{
+    width: 100%;
+    padding: 10px;
+}
+
+textarea{
+    resize: none;
+    width: 100%;
+    height: 100px;
+    padding:15px;
+    border-radius: 10px;
+}
+
+.sub button{
+    background-color: black;
+    color: white;
+    width: 100%;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 20px;
+}
+
+form p{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    text-align: center;
+    padding-top: 20px;
+}
+
+ /* sec 5 */
+
+.footer{
+    background:#101828;
+    color:#a8b4c7;
+    padding:60px 0 20px;
+}
+
+.content2 div{
+    float:left;
+}
+
+.footer-info{
+    width:45%;
+}
+
+.quick-links{
+    width:25%;
+
+}
+
+.contact-info{
+    width:30%;
+}
+
+.footer h2,footer h3{
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.quick-links a,.social a,.right a{
+color:#a8b4c7;
+text-decoration:none;
+}
+
+.quick-links ul{
+    list-style:none;
+}
+
+.quick-links li{
+    margin-bottom:10px;
+}
+
+.social a{
+    color:#a8b4c7;
+    text-decoration:none;
+    margin-right:20px;
+}
+
+hr{
+    border:1px solid ;
+    margin:40px 0 20px;
+}
+
+.left{
+    float:left;
+}
+
+.right{
+float:right;
+}
+
+.right a{
+color:#a8b4c7;
+text-decoration:none;
+margin-left:20px;
+}
